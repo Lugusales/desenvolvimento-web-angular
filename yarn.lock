@@ -7458,10 +7458,10 @@ strip-outer@^1.0.1:
   dependencies:
     escape-string-regexp "^1.0.2"
 
-stylelint-config-recess-order@^7.4.0:
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/stylelint-config-recess-order/-/stylelint-config-recess-order-7.4.0.tgz#472c15152966baeb358d43e3e1aeae2a90d1d116"
-  integrity sha512-W3G517cBaMDYRX5Fzhro4fhRkkLafLgVSPfQnhxbiLyMnbLq47RMF/NRaOJ4OQsKWYhsIHOIc2Q3VL0X3Q7oPg==
+stylelint-config-recess-order@^7.7.0:
+  version "7.7.0"
+  resolved "https://registry.yarnpkg.com/stylelint-config-recess-order/-/stylelint-config-recess-order-7.7.0.tgz#b15edd4f78384e992e8cecf78881c451cd352037"
+  integrity sha512-TWRkg+BrwHOki4pi9y1emWgx6pFwZXOYZhNsbEObke/mzYUJVJvDEzJJQXhH7ajslQJGcrExy8ZvJqDiUbhFpA==
 
 stylelint-config-recommended-scss@^16.0.0:
   version "16.0.1"
